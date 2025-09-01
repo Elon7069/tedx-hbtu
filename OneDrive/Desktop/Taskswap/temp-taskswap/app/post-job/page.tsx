@@ -27,7 +27,9 @@ export default function PostJobPage() {
 
   // Redirect to login if user is not authenticated
   useEffect(() => {
+    console.log('Post-job auth check:', { authLoading, currentUser: !!currentUser, userEmail: currentUser?.email })
     if (!authLoading && !currentUser) {
+      console.log('Redirecting to login from post-job')
       router.push('/login')
       return
     }

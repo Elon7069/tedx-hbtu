@@ -62,6 +62,11 @@ export default function ModernHeader({ className }: ModernHeaderProps) {
   const router = useRouter()
   const { currentUser, logout, loading } = useAuth()
 
+  // Debug auth state
+  useEffect(() => {
+    console.log('Header auth state:', { loading, currentUser: !!currentUser, userEmail: currentUser?.email })
+  }, [loading, currentUser])
+
   // Determine user role from user metadata or default to freelancer
   const userRole = currentUser?.user_metadata?.role || 'freelancer'
   const currentNavigation = userRole === 'client' ? clientNavigation : navigation
