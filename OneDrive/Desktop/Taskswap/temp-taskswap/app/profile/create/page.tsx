@@ -81,7 +81,7 @@ export default function CreateProfilePage() {
       
       // Redirect based on user type
       if (profileData.userType === 'freelancer') {
-        router.push('/dashboard/jobs?welcome=true')
+        router.push('/my-jobs?welcome=true')
       } else {
         router.push('/dashboard?welcome=true')
       }

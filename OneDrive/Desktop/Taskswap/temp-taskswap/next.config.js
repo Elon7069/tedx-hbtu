@@ -57,7 +57,7 @@ const nextConfig = {
     return [
       {
         source: '/dashboard',
-        destination: '/dashboard/jobs',
+        destination: '/my-jobs',
         permanent: false,
       },
     ];
