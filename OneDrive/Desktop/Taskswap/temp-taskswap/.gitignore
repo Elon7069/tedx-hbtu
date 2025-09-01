@@ -1,0 +1,55 @@
+# Dependencies
+node_modules
+**/node_modules
+/.pnp
+.pnp.js
+
+# Environment variables
+.env
+**/.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build files
+/build
+/dist
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase
+firebase-admin-key.json
+**/firebase-admin-key.json
+**/serviceAccountKey.json
+
+# Build outputs
+.next/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db node_modules/

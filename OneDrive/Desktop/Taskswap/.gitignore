@@ -1,0 +1,39 @@
+# Exclude everything by default
+*
+
+# But include the gitignore file itself
+!.gitignore
+
+# Include the temp-taskswap directory
+!temp-taskswap/
+
+# Include specific source directories and files in temp-taskswap
+!temp-taskswap/app/
+!temp-taskswap/app/**
+!temp-taskswap/components/
+!temp-taskswap/components/**
+!temp-taskswap/lib/
+!temp-taskswap/lib/**
+!temp-taskswap/supabase/
+!temp-taskswap/supabase/**
+!temp-taskswap/scripts/
+!temp-taskswap/scripts/**
+!temp-taskswap/*.js
+!temp-taskswap/*.ts
+!temp-taskswap/*.json
+!temp-taskswap/*.md
+!temp-taskswap/.gitignore
+
+# Explicitly exclude large directories in temp-taskswap
+temp-taskswap/node_modules/
+temp-taskswap/.next/
+temp-taskswap/dist/
+temp-taskswap/build/
+temp-taskswap/out/
+temp-taskswap/tsconfig.tsbuildinfo
+
+# Exclude environment files in temp-taskswap
+temp-taskswap/.env.local
+temp-taskswap/.env.development.local
+temp-taskswap/.env.test.local
+temp-taskswap/.env.production.local
