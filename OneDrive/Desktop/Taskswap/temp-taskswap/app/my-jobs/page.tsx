@@ -1,6 +1,8 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { useRouter } from 'next/navigation'
+import { useAuth } from '@/lib/contexts/AuthContext'
 import { useProjects } from '@/lib/contexts/ProjectContext'
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
@@ -135,8 +137,18 @@ const mockCompleted: Job[] = [
 
 
 export default function MyJobsPage() {
+  const router = useRouter()
+  const { currentUser, loading: authLoading } = useAuth()
   const { userProjects, userProposals } = useProjects()
   const [activeTab, setActiveTab] = useState('posted')
+
+  // Redirect to login if user is not authenticated
+  useEffect(() => {
+    if (!authLoading && !currentUser) {
+      router.push('/login')
+      return
+    }
+  }, [currentUser, authLoading, router])
 
   // Create tabs with dynamic counts
   const tabs = [
@@ -487,6 +499,20 @@ export default function MyJobsPage() {
       case 'completed': return renderCompleted()
       default: return null
     }
+  }
+
+  // Show loading while checking authentication
+  if (authLoading) {
+    return (
+      <div className="min-h-screen bg-surface-muted flex items-center justify-center">
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
+      </div>
+    )
+  }
+
+  // Don't render anything if user is not authenticated (will redirect)
+  if (!currentUser) {
+    return null
   }
 
   return (

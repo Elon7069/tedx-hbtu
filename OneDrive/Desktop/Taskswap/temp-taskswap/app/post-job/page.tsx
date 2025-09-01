@@ -1,7 +1,8 @@
 'use client'
 
 import { useRouter } from 'next/navigation'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { useAuth } from '@/lib/contexts/AuthContext'
 import MultiStepJobForm from '@/components/forms/MultiStepJobForm'
 import { jobsApi } from '@/lib/api/client'
 import toast from 'react-hot-toast'
@@ -21,7 +22,16 @@ interface FormData {
 
 export default function PostJobPage() {
   const router = useRouter()
+  const { currentUser, loading: authLoading } = useAuth()
   const [isSubmitting, setIsSubmitting] = useState(false)
+
+  // Redirect to login if user is not authenticated
+  useEffect(() => {
+    if (!authLoading && !currentUser) {
+      router.push('/login')
+      return
+    }
+  }, [currentUser, authLoading, router])
 
   const handleSubmit = async (data: FormData) => {
     setIsSubmitting(true)
@@ -56,6 +66,20 @@ export default function PostJobPage() {
 
   const handleCancel = () => {
     router.back()
+  }
+
+  // Show loading while checking authentication
+  if (authLoading) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-background via-background to-secondary/5 flex items-center justify-center">
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
+      </div>
+    )
+  }
+
+  // Don't render anything if user is not authenticated (will redirect)
+  if (!currentUser) {
+    return null
   }
 
   return (
