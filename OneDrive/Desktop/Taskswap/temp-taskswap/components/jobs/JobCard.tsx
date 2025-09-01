@@ -56,7 +56,7 @@ export default function JobCard({ job, onSave, onApply }: JobCardProps) {
   const router = useRouter()
   
   const handleViewDetails = () => {
-    router.push(`/jobs/${job.id}`)
+    router.push(`/projects/${job.id}`)
   }
   
   const handleApply = () => {
@@ -64,7 +64,7 @@ export default function JobCard({ job, onSave, onApply }: JobCardProps) {
       onApply(job.id)
     } else {
       // Default behavior: navigate to job details with apply intent
-      router.push(`/jobs/${job.id}?action=apply`)
+      router.push(`/projects/${job.id}?action=apply`)
     }
   }
   
