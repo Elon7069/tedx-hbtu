@@ -52,8 +52,8 @@ const navigation = [
 ]
 
 const clientNavigation = [
-  { name: 'Find Talent', href: '/browse-freelancers', icon: Search },
-  { name: 'My Projects', href: '/my-projects', icon: Briefcase },
+  { name: 'Browse Jobs', href: '/browse-jobs', icon: Search },
+  { name: 'My Jobs', href: '/my-jobs', icon: Briefcase },
 ]
 
 export default function ModernHeader({ className }: ModernHeaderProps) {
