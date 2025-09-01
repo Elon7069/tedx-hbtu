@@ -119,7 +119,7 @@ export default function ApplyToProjectPage() {
         <Button variant="ghost" className="mb-6" asChild>
           <Link href="/browse-jobs">
             <ArrowLeft className="h-4 w-4 mr-2" />
-            Back to Browse Jobs
+            Back to Browse Projects
           </Link>
         </Button>
 

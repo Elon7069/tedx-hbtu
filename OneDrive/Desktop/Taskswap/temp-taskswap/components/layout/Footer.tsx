@@ -3,8 +3,8 @@ import { Sparkles, Twitter, Github, Linkedin } from 'lucide-react'
 
 const navigation = {
   platform: [
-    { name: 'Browse Jobs', href: '/browse-jobs' },
-    { name: 'Post Job', href: '/post-job' },
+    { name: 'Browse Projects', href: '/browse-jobs' },
+    { name: 'Post Project', href: '/post-job' },
     { name: 'How it Works', href: '/how-it-works' },
     { name: 'Success Stories', href: '/success-stories' },
   ],

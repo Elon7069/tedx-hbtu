@@ -140,7 +140,7 @@ export default function MyJobsPage() {
 
   // Create tabs with dynamic counts
   const tabs = [
-    { id: 'posted', name: 'Posted', count: userProjects.length, description: 'Jobs you\'ve posted' },
+    { id: 'posted', name: 'Posted', count: userProjects.length, description: 'Projects you\'ve posted' },
     { id: 'bids', name: 'Bids', count: userProposals.length, description: 'Your proposals' },
     { id: 'in-progress', name: 'In Progress', count: mockInProgress.length, description: 'Active projects' },
     { id: 'completed', name: 'Completed', count: mockCompleted.length, description: 'Finished work' }
@@ -165,11 +165,11 @@ export default function MyJobsPage() {
         <Card>
           <CardContent className="text-center py-12">
             <FileText className="h-12 w-12 text-ink-sub mx-auto mb-4" />
-            <h3 className="text-lg font-semibold text-ink-heading mb-2">No jobs posted yet</h3>
-            <p className="text-ink-sub mb-6">Start by posting your first job to find great freelancers</p>
+            <h3 className="text-lg font-semibold text-ink-heading mb-2">No projects posted yet</h3>
+            <p className="text-ink-sub mb-6">Start by posting your first project to find great freelancers</p>
             <Button>
               <Plus className="w-4 h-4 mr-2" />
-              Post Your First Job
+              Post Your First Project
             </Button>
           </CardContent>
         </Card>
@@ -265,9 +265,9 @@ export default function MyJobsPage() {
           <CardContent className="text-center py-12">
             <FileText className="h-12 w-12 text-ink-sub mx-auto mb-4" />
             <h3 className="text-lg font-semibold text-ink-heading mb-2">No proposals submitted yet</h3>
-            <p className="text-ink-sub mb-6">Browse available jobs and submit your first proposal</p>
+            <p className="text-ink-sub mb-6">Browse available projects and submit your first proposal</p>
             <Button>
-              Browse Jobs
+              Browse Projects
               <ChevronRight className="w-4 h-4 ml-2" />
             </Button>
           </CardContent>
@@ -495,12 +495,12 @@ export default function MyJobsPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-8">
           <div>
-            <h1 className="text-h1 text-ink-heading mb-2">My Jobs</h1>
-            <p className="text-ink-body">Manage your posted jobs, proposals, and ongoing work</p>
+            <h1 className="text-h1 text-ink-heading mb-2">My Projects</h1>
+            <p className="text-ink-body">Manage your posted projects, proposals, and ongoing work</p>
           </div>
           <Button>
             <Plus className="w-4 h-4 mr-2" />
-            Post New Job
+            Post New Project
           </Button>
         </div>
 

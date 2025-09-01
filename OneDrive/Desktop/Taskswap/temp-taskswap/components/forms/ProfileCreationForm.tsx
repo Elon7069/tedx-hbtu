@@ -574,7 +574,7 @@ export default function ProfileCreationForm({ onComplete, onCancel }: ProfileCre
             <div className="space-y-6">
               <div>
                 <h2 className="text-2xl font-bold text-neutral-900 mb-2">You're All Set!</h2>
-                <p className="text-neutral-600">Your client profile is ready. You can start posting jobs right away.</p>
+                <p className="text-neutral-600">Your client profile is ready. You can start posting projects right away.</p>
               </div>
               <div className="bg-success-50 border border-success-200 rounded-xl p-6">
                 <CheckCircleIcon className="h-12 w-12 text-success-600 mx-auto mb-4" />
@@ -666,8 +666,8 @@ export default function ProfileCreationForm({ onComplete, onCancel }: ProfileCre
               <h2 className="text-2xl font-bold text-neutral-900 mb-2">Profile Complete!</h2>
               <p className="text-neutral-600">
                 {profileData.userType === 'freelancer' 
-                  ? "Your freelancer profile is ready. You can now start applying for jobs!"
-                  : "Your client profile is ready. You can now start posting jobs!"}
+                  ? "Your freelancer profile is ready. You can now start applying for projects!"
+                  : "Your client profile is ready. You can now start posting projects!"}
               </p>
             </div>
 

@@ -151,7 +151,7 @@ export default function DashboardPage() {
           <div className="mt-4 sm:mt-0">
             <Link href="/post-job" className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-primary-foreground bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
               <PlusIcon className="h-4 w-4 mr-2" />
-              <span>Post New Job</span>
+              <span>Post New Project</span>
             </Link>
           </div>
         </div>
@@ -244,7 +244,7 @@ export default function DashboardPage() {
                 </p>
                 <div className="mt-4">
                   <Link href="/post-job" className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-primary-foreground bg-primary hover:bg-primary/90">
-                    Post Job
+                    Post Project
                   </Link>
                 </div>
               </div>
@@ -289,7 +289,7 @@ export default function DashboardPage() {
                   <PlusIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div className="ml-3">
-                  <p className="font-medium text-foreground">Post Job</p>
+                  <p className="font-medium text-foreground">Post Project</p>
                   <p className="text-sm text-muted-foreground">Find the perfect freelancer</p>
                 </div>
               </Link>

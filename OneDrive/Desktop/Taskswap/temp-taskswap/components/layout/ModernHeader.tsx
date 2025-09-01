@@ -47,13 +47,13 @@ interface ModernHeaderProps {
 }
 
 const navigation = [
-  { name: 'Browse Jobs', href: '/browse-jobs', icon: Search },
-  { name: 'My Jobs', href: '/my-jobs', icon: List },
+  { name: 'Browse Projects', href: '/browse-jobs', icon: Search },
+  { name: 'My Projects', href: '/my-jobs', icon: List },
 ]
 
 const clientNavigation = [
-  { name: 'Browse Jobs', href: '/browse-jobs', icon: Search },
-  { name: 'My Jobs', href: '/my-jobs', icon: Briefcase },
+  { name: 'Browse Projects', href: '/browse-jobs', icon: Search },
+  { name: 'My Projects', href: '/my-jobs', icon: Briefcase },
 ]
 
 export default function ModernHeader({ className }: ModernHeaderProps) {
@@ -143,7 +143,7 @@ export default function ModernHeader({ className }: ModernHeaderProps) {
                 <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                 <Input
                   type="search"
-                  placeholder="Search jobs, freelancers..."
+                  placeholder="Search projects, freelancers..."
                   className="pl-10 w-full bg-muted/50 border-0 focus:bg-background"
                 />
               </div>
@@ -256,7 +256,7 @@ export default function ModernHeader({ className }: ModernHeaderProps) {
                       <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                       <Input
                         type="search"
-                        placeholder="Search jobs, freelancers..."
+                        placeholder="Search projects, freelancers..."
                         className="pl-10"
                       />
                     </div>

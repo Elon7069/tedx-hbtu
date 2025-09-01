@@ -64,7 +64,7 @@ export default function PostJobPage() {
         {/* Header */}
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold text-foreground mb-4">
-            Post a New Job
+            Post a New Project
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Find the perfect freelancer for your project. Describe your needs and connect with top talent.
