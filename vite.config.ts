@@ -5,7 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: '/tedx-hbtu/',
+  base: mode === 'github' ? '/tedx-hbtu/' : '/',
   server: {
     host: "::",
     port: 8080,
@@ -21,7 +21,7 @@ export default defineConfig(({ mode }) => ({
     },
   },
   build: {
-    outDir: 'docs',
+    outDir: mode === 'github' ? 'docs' : 'dist',
     sourcemap: true,
   },
 }));
