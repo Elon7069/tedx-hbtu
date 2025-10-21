@@ -108,6 +108,7 @@ html {
 
   body {
     @apply bg-background text-foreground antialiased;
+    overflow-x: hidden;
   }
 
   /* Typography scale defaults */
@@ -149,4 +150,14 @@ body { font-family: Inter, Poppins, ui-sans-serif, system-ui, -apple-system, "Se
   .glass { @apply backdrop-blur-lg bg-black/30 border border-white/10; }
 
   .container-page { @apply px-6 sm:px-8 lg:px-12; }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }

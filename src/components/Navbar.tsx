@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link, useLocation } from "react-router-dom";
+import { motion } from "framer-motion";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -101,7 +102,10 @@ const Navbar = () => {
             const LinkContent = (
               <span className="px-1">
                 {item.label}
-                <span className={`absolute left-0 -bottom-1 h-0.5 w-full transition-all ${isActive ? 'bg-red-600' : 'bg-transparent group-hover:bg-red-600'}`} />
+                <span className="absolute left-0 -bottom-1 h-0.5 w-full bg-transparent" />
+                {isActive && (
+                  <motion.span layoutId="active-link" className="absolute left-0 -bottom-1 h-0.5 w-full bg-red-600" />
+                )}
               </span>
             );
             return (
