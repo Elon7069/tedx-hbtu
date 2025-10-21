@@ -1,5 +1,7 @@
-
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+import { fadeInUp, staggerChildren } from "@/lib/motion";
+import { Linkedin, Twitter } from "lucide-react";
 
 const Speakers = () => {
   const speakers = [
@@ -30,43 +32,64 @@ const Speakers = () => {
   ];
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20 bg-gradient-to-b from-gray-950 to-black">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-5xl font-bold text-black mb-6">Our Speakers</h2>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">Our Speakers</h2>
           <div className="h-1 w-24 bg-red-600 mx-auto mb-6" />
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">
             Meet the visionaries, innovators, and change-makers who will share their transformative ideas at TEDxHBTU.
           </p>
         </div>
-        
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <motion.div 
+          className="grid md:grid-cols-2 lg:grid-cols-4 gap-8"
+          variants={staggerChildren(0.08)}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           {speakers.map((speaker, index) => (
-            <div 
+            <motion.div 
               key={index}
-              className="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              variants={fadeInUp}
+              className="group relative bg-white/5 border border-white/10 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
             >
-              <div className="relative">
+              <div className="relative overflow-hidden">
                 <img 
                   src={speaker.image} 
                   alt={speaker.name}
-                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-black/20 hover:bg-black/10 transition-all duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                {/* Hover overlay */}
+                <div className="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-center">
+                    <p className="text-gray-300 max-w-xs mx-auto px-6">{speaker.topic}</p>
+                    <div className="flex gap-3 justify-center mt-4">
+                      <a aria-label="LinkedIn" href="#" className="w-9 h-9 rounded-full bg-white/10 border border-white/20 hover:border-white/40 text-white flex items-center justify-center">
+                        <Linkedin className="w-4 h-4" />
+                      </a>
+                      <a aria-label="Twitter" href="#" className="w-9 h-9 rounded-full bg-white/10 border border-white/20 hover:border-white/40 text-white flex items-center justify-center">
+                        <Twitter className="w-4 h-4" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-black mb-2">{speaker.name}</h3>
-                <p className="text-red-600 font-semibold mb-3">{speaker.title}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">{speaker.topic}</p>
+                <h3 className="text-xl font-bold text-white mb-1">{speaker.name}</h3>
+                <p className="text-red-400 font-medium">{speaker.title}</p>
               </div>
-            </div>
+            </motion.div>
           ))}
-        </div>
-        
+        </motion.div>
+
         <div className="text-center mt-12">
           <Button 
             variant="outline" 
-            className="border-red-600 text-red-600 hover:bg-red-600 hover:text-white px-8 py-3"
+            className="border-white/30 text-white bg-white/5 hover:bg-white/10 hover:border-white/40 px-8 py-3"
           >
             Apply as Speaker
           </Button>

@@ -24,6 +24,15 @@ export default tseslint.config(
         { allowConstantExport: true },
       ],
       "@typescript-eslint/no-unused-vars": "off",
+      // shadcn/ui uses some empty interface extensions for typing ergonomics
+      "@typescript-eslint/no-empty-object-type": "off",
+    },
+  },
+  // Allow require() in Tailwind config and similar build-time configs
+  {
+    files: ["tailwind.config.ts"],
+    rules: {
+      "@typescript-eslint/no-require-imports": "off",
     },
   }
 );

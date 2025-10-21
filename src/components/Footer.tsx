@@ -1,9 +1,8 @@
-
 import { MapPin, Mail, Phone } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-16">
+    <footer className="bg-black text-white py-16 relative border-t border-white/10">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Event Info */}
