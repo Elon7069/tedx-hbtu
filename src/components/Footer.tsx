@@ -4,6 +4,7 @@ const Footer = () => {
   return (
     <footer className="bg-black text-white py-16 relative border-t border-white/10">
       <div className="max-w-6xl mx-auto px-6">
+        <div className="h-px w-full bg-gradient-to-r from-transparent via-red-600 to-transparent mb-10 opacity-60" />
         <div className="grid md:grid-cols-4 gap-8">
           {/* Event Info */}
           <div className="col-span-2">

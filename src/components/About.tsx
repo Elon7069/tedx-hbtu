@@ -10,7 +10,7 @@ const About = () => {
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">About TEDxHBTU</h2>
+          <h2 className="font-display text-4xl md:text-5xl font-extrabold text-white mb-6">About TEDxHBTU</h2>
           <div className="h-1 w-24 bg-red-600 mx-auto" />
         </div>
       
@@ -22,7 +22,7 @@ const About = () => {
           viewport={{ once: true }}
         >
           <motion.div className="space-y-6" variants={slideInLeft}>
-            <h3 className="text-2xl md:text-3xl font-bold text-white">The Spirit of TEDx</h3>
+            <h3 className="font-display text-2xl md:text-3xl font-bold text-white">The Spirit of TEDx</h3>
             <p className="text-lg text-gray-300 leading-relaxed">
               TEDx events are independent TED-like conferences that bring together bright minds to give talks that are idea-focused,
               and on a wide range of subjects, to foster learning, inspiration and wonder — and provoke conversations that matter.
@@ -34,7 +34,7 @@ const About = () => {
           </motion.div>
         
           <motion.div className="space-y-6" variants={slideInRight}>
-            <h3 className="text-2xl md:text-3xl font-bold text-white">NSS HBTU Vision</h3>
+            <h3 className="font-display text-2xl md:text-3xl font-bold text-white">NSS HBTU Vision</h3>
             <p className="text-lg text-gray-300 leading-relaxed">
               The National Service Scheme (NSS) at HBTU is committed to community service and social development.
               By organizing TEDxHBTU, we're extending our mission to create positive change through the power of ideas.

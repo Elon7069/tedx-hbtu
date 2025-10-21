@@ -118,3 +118,35 @@ html {
 
 /* Font family */
 body { font-family: Inter, Poppins, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* Display font for big headings */
+.font-display { font-family: 'Montserrat', Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* Premium background and utilities */
+@layer utilities {
+  .bg-app {
+    background-color: #0a0a0a;
+    background-image:
+      radial-gradient(1200px 600px at 10% -10%, rgba(230,43,30,0.08), transparent 50%),
+      radial-gradient(800px 400px at 90% 10%, rgba(230,43,30,0.06), transparent 55%),
+      radial-gradient(600px 300px at 50% 120%, rgba(255,255,255,0.06), transparent 60%),
+      linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0));
+  }
+
+  .spotlight {
+    position: relative;
+  }
+  .spotlight::before {
+    content: "";
+    position: absolute;
+    inset: -20% -10% auto -10%;
+    height: 60%;
+    background: radial-gradient(closest-side, rgba(230,43,30,0.22), rgba(230,43,30,0) 70%);
+    filter: blur(24px);
+    pointer-events: none;
+  }
+
+  .glass { @apply backdrop-blur-lg bg-black/30 border border-white/10; }
+
+  .container-page { @apply px-6 sm:px-8 lg:px-12; }
+}

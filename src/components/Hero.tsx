@@ -24,8 +24,8 @@ const Hero = () => {
         whileInView="show"
         viewport={{ once: true }}
       >
-  <motion.div className="mb-8" variants={fadeInUp}>
-          <h1 className="text-6xl md:text-8xl font-extrabold mb-6 tracking-tight">
+        <motion.div className="mb-8" variants={fadeInUp}>
+          <h1 className="font-display text-6xl md:text-8xl font-extrabold mb-6 tracking-tight">
             <span className="text-white">TEDx</span>
             <span className="text-red-600">HBTU</span>
           </h1>
@@ -47,20 +47,24 @@ const Hero = () => {
           </div>
         </motion.div>
 
-  <motion.div className="flex flex-col sm:flex-row gap-4 justify-center" variants={fadeInUp}>
-          <Button 
-            size="lg" 
-            className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg shadow-red-600/20"
-          >
-            Register Now
-          </Button>
-          <Button 
-            variant="outline" 
-            size="lg" 
-            className="border-white/30 text-white bg-white/10 hover:bg-white/20 hover:text-white px-8 py-4 text-lg font-semibold transition-all duration-300"
-          >
-            Learn More
-          </Button>
+        <motion.div className="flex flex-col sm:flex-row gap-4 justify-center" variants={fadeInUp}>
+          <a href="/register">
+            <Button 
+              size="lg" 
+              className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg shadow-red-600/20"
+            >
+              Register Now
+            </Button>
+          </a>
+          <a href="#about">
+            <Button 
+              variant="outline" 
+              size="lg" 
+              className="border-white/30 text-white bg-white/10 hover:bg-white/20 hover:text-white px-8 py-4 text-lg font-semibold transition-all duration-300"
+            >
+              Learn More
+            </Button>
+          </a>
         </motion.div>
       </motion.div>
       

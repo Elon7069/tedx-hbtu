@@ -56,7 +56,7 @@ const Partners = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-5xl md:text-6xl font-bold text-white mb-6">
+          <h2 className="font-display text-5xl md:text-6xl font-bold text-white mb-6">
             Partners & Sponsors
           </h2>
           <div className="h-1 w-24 bg-red-600 mx-auto mb-6" />
@@ -149,6 +149,22 @@ const Partners = () => {
               ))}
             </div>
           </motion.div>
+        </div>
+
+        {/* Logo marquee */}
+        <div className="mt-20 overflow-hidden border-y border-white/10 py-6">
+          <div className="flex gap-10 whitespace-nowrap animate-marquee">
+            {Array.from({ length: 2 }).map((_, loopIndex) => (
+              <div key={loopIndex} className="flex gap-10">
+                {["Tech Corp","Innovation Labs","Future Systems","Digital Solutions","Creative Studio","Startup Hub"].map((name, i) => (
+                  <div key={i} className="flex items-center gap-3 grayscale hover:grayscale-0 transition-all">
+                    <div className="w-10 h-10 rounded-md bg-white/10 border border-white/20 grid place-items-center text-xs text-white/80">{name.split(' ').map(w=>w[0]).join('')}</div>
+                    <span className="text-white/70">{name}</span>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
         
         {/* Partnership Benefits */}

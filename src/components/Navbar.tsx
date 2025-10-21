@@ -84,7 +84,7 @@ const Navbar = () => {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 border-b border-white/10 transition-all ${scrolled ? 'bg-black/70 backdrop-blur-xl shadow-lg' : 'bg-transparent backdrop-blur-sm'}`}>
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
-        <Link to="/" className="text-2xl font-bold">
+        <Link to="/" className="text-2xl font-bold font-display tracking-tight">
           <span className="text-white">TEDx</span>
           <span className="text-red-600">HBTU</span>
         </Link>
@@ -116,9 +116,11 @@ const Navbar = () => {
               )
             );
           })}
-          <Button className="bg-red-600 hover:bg-red-700 shadow-lg shadow-red-600/20">
-            Register
-          </Button>
+          <Link to="/register">
+            <Button className="bg-red-600 hover:bg-red-700 shadow-lg shadow-red-600/20 px-5 py-2 rounded-full">
+              Register
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile Menu */}
@@ -151,9 +153,11 @@ const Navbar = () => {
                   </a>
                 )
               ))}
-              <Button className="bg-red-600 hover:bg-red-700">
-                Register
-              </Button>
+              <Link to="/register" onClick={() => setIsOpen(false)}>
+                <Button className="bg-red-600 hover:bg-red-700 w-full">
+                  Register
+                </Button>
+              </Link>
             </div>
           </SheetContent>
         </Sheet>

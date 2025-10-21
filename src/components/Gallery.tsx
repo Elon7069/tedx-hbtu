@@ -15,7 +15,7 @@ const Gallery = () => {
     <section className="py-20 bg-gradient-to-b from-gray-950 to-black">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">Gallery & Media</h2>
+          <h2 className="font-display text-4xl md:text-5xl font-extrabold text-white mb-6">Gallery & Media</h2>
           <div className="h-1 w-24 bg-red-600 mx-auto mb-6" />
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">A glimpse into the energy and preparation behind TEDxHBTU.</p>
         </div>
